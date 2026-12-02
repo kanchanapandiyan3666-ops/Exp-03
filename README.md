@@ -34,7 +34,8 @@ To design and develop a Railway Management System that allows users to search tr
 
 # ACTIVITY DIAGRAM:
 
-<img width="630" height="626" alt="Screenshot 2026-12-02 230629" src="https://github.com/user-attachments/assets/e8dd4dae-5f2c-4d90-9c99-defb309a4c16" />
+<img width="662" height="711" alt="Screenshot 2026-12-02 231728" src="https://github.com/user-attachments/assets/b6831f6f-8ee6-41ac-a7ff-591f25854252" />
+
 
 # PACKAGE DIAGRAM:
 
